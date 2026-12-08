@@ -33,5 +33,10 @@ namespace SistemaMecanicaACQ
                 MessageBox.Show("Algo esta errado, favor confira os seus dados");
             }
         }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+                
+        }
     }
 }
